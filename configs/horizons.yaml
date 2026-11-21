@@ -1,0 +1,9 @@
+# Horizon sweep configuration (Experiment 1).
+# Values match scripts/run_hmm_experiments.py (base condition, layer 2).
+layer: 2
+horizons: [1, 2, 4, 8, 16, 32, 64]
+k: 8
+window: rectangular          # primary; hann used as robustness control
+max_lag: 64
+# subspace overlap computed for all horizon pairs at this k
+random_baseline_seed: 0

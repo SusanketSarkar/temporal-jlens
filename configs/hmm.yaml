@@ -1,0 +1,12 @@
+# Synthetic HMM dataset configuration (base condition).
+# Used by scripts/generate_data.py and scripts/train_hmm.py.
+# Factor 0 is stationary (v=0); factor 1 oscillates (v=2, period 4 tokens).
+n_latents: 2
+n_states: 8
+persistence: 0.85
+velocity: [0, 2]
+diffusion: 0.25
+reveal: 0.2
+seq_len: 192
+n_seqs: 30000
+seed: 100

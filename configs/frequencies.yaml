@@ -1,0 +1,12 @@
+# Frequency (omega-J-lens) sweep configuration (Experiment 3).
+# Values match scripts/run_hmm_experiments.py (base condition, layer 2).
+layer: 2
+h: 64                        # aggregation window length H
+k: 8
+window: rectangular          # primary; hann used as robustness control
+# Theoretical-motivated grid (rad/token). pi/2 matches factor 1 (v=2, n=8).
+frequencies: [0.0, 0.39269908169872414, 0.7853981633974483, 1.5707963267948966,
+              2.356194490192345, 3.141592653589793]
+#   = [0, pi/8, pi/4, pi/2, 3pi/4, pi]
+# DFT grid (optional, for spectral analysis): omega_k = 2*pi*k/H with H = h
+random_freq_control_seed: 1

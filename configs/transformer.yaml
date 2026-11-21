@@ -1,0 +1,21 @@
+# Controlled transformer configuration (base model) + training hyper-parameters.
+# Model fields match src.models.transformer.TransformerConfig.
+d_model: 128
+n_layers: 4
+n_heads: 4
+d_mlp: 512
+context_len: 192
+rope_base: 10000.0
+tie_weights: false
+dropout: 0.1
+# vocab_size is derived from the HMM ( (n_states+1)^n_latents = 81 ); set explicitly
+# only when it differs from the data config.
+# vocab_size: 81
+
+# --- training (used by scripts/train_hmm.py) ---
+epochs: 20
+batch_size: 64
+lr: 0.0003
+weight_decay: 0.1
+model_seed: 0
+device: cuda
